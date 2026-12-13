@@ -1,0 +1,4 @@
+interface:
+  display_name: "管理世界投稿与模拟外审"
+  short_description: "结合年度外审致谢、作者投稿经历与同刊论文，核查案例证据并给出具体改稿方案。"
+  default_prompt: "请用 $guanli-shijie 对照作者投稿经历、年度致谢名单与相近论文，模拟编辑和外审对这份稿件的追问，指出原文位置、补证办法和可直接替换的句子。"
